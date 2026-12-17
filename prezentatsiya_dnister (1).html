@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Річка Дністер — презентація</title>
+<style>
+:root{--bg:#071b24;--panel:#102d38;--text:#eef8f7;--muted:#b7d0d1;--accent:#57d6c2;--accent2:#9be7dc}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:radial-gradient(circle at 80% 10%,#174b54 0,transparent 32%),linear-gradient(135deg,#06151e,#0b2933 60%,#123c43);color:var(--text);min-height:100vh;overflow:hidden}
+.deck{min-height:100vh;display:grid;place-items:center;padding:28px}.slide{display:none;width:min(1050px,94vw);min-height:min(650px,85vh);padding:clamp(28px,5vw,64px);border:1px solid #ffffff20;border-radius:28px;background:linear-gradient(145deg,#102f3beF,#0a202bdF);box-shadow:0 24px 80px #0007;position:relative;overflow:hidden}
+.slide.active{display:flex;flex-direction:column;justify-content:center;animation:appear .35s ease}@keyframes appear{from{opacity:.3;transform:translateY(10px)}to{opacity:1;transform:none}}
+.slide:after{content:"";position:absolute;width:300px;height:300px;border:1px solid #57d6c225;border-radius:50%;right:-110px;top:-120px;box-shadow:0 0 0 35px #57d6c20c,0 0 0 70px #57d6c208;pointer-events:none}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;margin-bottom:18px}
+h1{font-size:clamp(2.7rem,7vw,5.7rem);line-height:.98;margin:0 0 24px;letter-spacing:-.055em}h2{font-size:clamp(2rem,4.6vw,3.5rem);line-height:1.05;margin:0 0 25px;letter-spacing:-.04em}
+p,li{font-size:clamp(1rem,1.7vw,1.22rem);line-height:1.65;color:var(--muted)}p{max-width:780px;margin:0 0 16px}ul{padding-left:1.25em;margin:0;max-width:820px}li{padding:5px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:24px}.stat,.info{background:#ffffff0b;border:1px solid #ffffff18;border-radius:18px;padding:20px}.stat strong{display:block;color:var(--accent2);font-size:clamp(1.7rem,3vw,2.5rem);margin-bottom:6px}.stat span,.info span{color:var(--muted);line-height:1.45}.info b{display:block;color:#f4fffd;font-size:1.05rem;margin-bottom:7px}
+.hero-art{position:absolute;right:5%;bottom:8%;width:34%;opacity:.75;max-width:340px}.hero-art svg{width:100%;height:auto}
+.pill{display:inline-flex;border:1px solid #57d6c266;color:var(--accent2);border-radius:999px;padding:9px 14px;margin:8px 8px 0 0;font-size:.9rem}
+.footer{position:fixed;bottom:18px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:14px;z-index:5}
+.nav{border:1px solid #ffffff2c;background:#102f3b;color:white;border-radius:999px;padding:12px 20px;font-size:1rem;cursor:pointer;transition:.2s}.nav:hover{background:#1a4853;border-color:var(--accent)}
+.nav:disabled{opacity:.35;cursor:not-allowed}.counter{color:#d0e4e2;font-variant-numeric:tabular-nums;min-width:58px;text-align:center}
+.progress{position:fixed;top:0;left:0;height:4px;background:var(--accent);width:0;transition:width .25s;z-index:10}
+a.contact{display:inline-block;text-decoration:none;background:var(--accent);color:#052129;font-weight:800;padding:14px 20px;border-radius:13px;margin:8px 10px 0 0;transition:.2s}a.contact:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.sources a{color:var(--accent2);overflow-wrap:anywhere}.small{font-size:.92rem!important}
+@media(max-width:600px){.deck{padding:12px}.slide{min-height:82vh;padding:26px 22px 80px;border-radius:20px}.hero-art{width:45%;opacity:.22}.footer{bottom:9px}.nav{padding:10px 15px}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<main class="deck">
+<section class="slide active">
+ <div class="eyebrow">Навчальна презентація · Географія</div>
+ <h1>Річка<br><span style="color:var(--accent)">Дністер</span></h1>
+ <p>Одна з найбільших річок України та важлива водна артерія Східної Європи. Її шлях поєднує Карпати, Поділля, Молдову й Чорне море.</p>
+ <div><span class="pill">Природа</span><span class="pill">Географія</span><span class="pill">Екологія</span></div>
+ <div class="hero-art"><svg viewBox="0 0 360 250" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 195C65 175 63 110 120 125C177 140 160 195 218 165C276 135 258 75 355 35" stroke="#57D6C2" stroke-width="13" stroke-linecap="round"/><path d="M5 220C75 195 83 145 130 155C184 166 180 218 239 187C296 157 292 105 355 75" stroke="#57D6C2" stroke-opacity=".25" stroke-width="3"/><circle cx="120" cy="125" r="9" fill="#9BE7DC"/><circle cx="218" cy="165" r="9" fill="#9BE7DC"/></svg></div>
+</section>
+<section class="slide">
+ <div class="eyebrow">01 · Загальна інформація</div><h2>Де протікає Дністер?</h2>
+ <p>Дністер бере початок в Українських Карпатах, далі тече територією України та Молдови, а потім знову повертається в Україну й впадає у Дністровський лиман, що сполучений із Чорним морем.</p>
+ <div class="grid"><div class="stat"><strong>1 362 км</strong><span>загальна довжина річки</span></div><div class="stat"><strong>72 100 км²</strong><span>площа басейну</span></div><div class="stat"><strong>7 областей</strong><span>української частини басейну</span></div></div>
+</section>
+<section class="slide">
+ <div class="eyebrow">02 · Витік і течія</div><h2>Шлях від Карпат до лиману</h2>
+ <ul><li><b>Верхня течія:</b> гірська ділянка з прохолодною водою, швидкою течією та численними притоками.</li><li><b>Середня течія:</b> річка проходить через Поділля, де долина місцями утворює мальовничі каньйони.</li><li><b>Нижня течія:</b> русло стає спокійнішим, а поблизу гирла формуються заплави й водно-болотні угіддя.</li></ul>
+ <p style="margin-top:20px">Серед важливих приток Дністра — Стрий, Свіча, Лімниця, Збруч, Серет і Смотрич.</p>
+</section>
+<section class="slide">
+ <div class="eyebrow">03 · Природні особливості</div><h2>Каньйони, заплави та лиман</h2>
+ <p>Дністер відомий різноманітними ландшафтами: від карпатських схилів до широких заплав на півдні. Дністровський каньйон — одна з найвиразніших природних пам’яток річкової долини.</p>
+ <div class="grid"><div class="info"><b>Дністровський каньйон</b><span>Високі скелясті береги, звивисте русло та краєвиди Поділля.</span></div><div class="info"><b>Дністровський лиман</b><span>Велика мілководна водойма біля узбережжя Чорного моря.</span></div><div class="info"><b>Заплавні озера</b><span>Важливі місця існування та відпочинку водоплавних птахів.</span></div></div>
+</section>
+<section class="slide">
+ <div class="eyebrow">04 · Рослинний і тваринний світ</div><h2>Життя навколо річки</h2>
+ <p>Басейн Дністра охоплює ліси, луки, степові ділянки та водно-болотні угіддя. Тут мешкають різні види риб, земноводних, ссавців і птахів.</p>
+ <ul><li>У заплавах можна зустріти видру та бобра.</li><li>Водно-болотні угіддя є важливими для чапель, качок та інших водоплавних птахів.</li><li>У верхів’ях басейну поширені лісові екосистеми Карпат.</li></ul>
+</section>
+<section class="slide">
+ <div class="eyebrow">05 · Значення для людей</div><h2>Чому Дністер важливий?</h2>
+ <div class="grid"><div class="info"><b>Питна вода</b><span>Річка є важливим джерелом водопостачання для населених пунктів України та Молдови.</span></div><div class="info"><b>Сільське господарство</b><span>Воду використовують для зрошення сільськогосподарських угідь.</span></div><div class="info"><b>Енергетика</b><span>На річці працюють гідроенергетичні споруди, зокрема Дністровський гідровузол.</span></div><div class="info"><b>Відпочинок і туризм</b><span>Долина приваблює мандрівників, любителів природи та водного туризму.</span></div></div>
+</section>
+<section class="slide">
+ <div class="eyebrow">06 · Екологічні проблеми</div><h2>Як зберегти Дністер?</h2>
+ <p>Стан річки залежить від діяльності людей і змін клімату. Серед основних викликів — забруднення води, надмірне використання ресурсів, зміни природного стоку та деградація прибережних екосистем.</p>
+ <ul><li>Не залишати сміття на берегах і в воді.</li><li>Очищувати стічні води та контролювати забруднення.</li><li>Охороняти заплави, ліси й місця існування рідкісних видів.</li><li>Розвивати спільне управління водними ресурсами України та Молдови.</li></ul>
+</section>
+<section class="slide">
+ <div class="eyebrow">07 · Висновок</div><h2>Дністер — природне багатство України</h2>
+ <p>Дністер має велике географічне, екологічне й господарське значення. Він об’єднує різні природні регіони та забезпечує водою мільйони людей. Збереження чистоти річки — спільна відповідальність держав, громад і кожної людини.</p>
+ <p style="color:var(--accent2);font-weight:700;margin-top:12px">Дякую за увагу!</p>
+</section>
+<section class="slide">
+ <div class="eyebrow">Додаткові посилання</div><h2>Зв’язок та джерела</h2>
+ <p>Офіційні та довідкові матеріали, використані для підготовки презентації:</p>
+ <ul class="sources small"><li><a href="https://davr.gov.ua/" target="_blank" rel="noopener">Державне агентство водних ресурсів України</a></li><li><a href="https://dniester-commission.org/en/dniester-river-basin/region/" target="_blank" rel="noopener">Комісія із захисту басейну річки Дністер — регіон</a></li><li><a href="https://www.osce.org/magazine/211691" target="_blank" rel="noopener">ОБСЄ — управління басейном Дністра</a></li></ul>
+ <div style="margin-top:28px"><a class="contact" href="https://t.me/xoroshust" target="_blank" rel="noopener">Связь с фюрером 1</a><a class="contact" href="https://t.me/cod3ins" target="_blank" rel="noopener">Связь с фюрером 2</a></div>
+</section>
+</main>
+<nav class="footer" aria-label="Навігація слайдами"><button class="nav" id="prev" type="button">← Назад</button><span class="counter" id="counter">1 / 9</span><button class="nav" id="next" type="button">Далі →</button></nav>
+<script>
+const slides=[...document.querySelectorAll('.slide')];let current=0;
+const counter=document.getElementById('counter'),progress=document.getElementById('progress'),prev=document.getElementById('prev'),next=document.getElementById('next');
+function show(i){current=Math.max(0,Math.min(slides.length-1,i));slides.forEach((s,n)=>s.classList.toggle('active',n===current));counter.textContent=`${current+1} / ${slides.length}`;progress.style.width=`${(current+1)/slides.length*100}%`;prev.disabled=current===0;next.disabled=current===slides.length-1}
+prev.addEventListener('click',()=>show(current-1));next.addEventListener('click',()=>show(current+1));
+document.addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();show(current+1)}if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();show(current-1)}});
+let startX=0;document.addEventListener('touchstart',e=>startX=e.changedTouches[0].screenX,{passive:true});document.addEventListener('touchend',e=>{const dx=e.changedTouches[0].screenX-startX;if(Math.abs(dx)>60)show(current+(dx<0?1:-1))},{passive:true});
+show(0);
+</script>
+</body>
+</html>
